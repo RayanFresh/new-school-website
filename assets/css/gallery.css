@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+html{
+    scroll-behavior: smooth;
+}
+.topbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 40px;
+    background: #0d1b3e;
+    color: white;
+    font-size: 15px;
+    height: 40px;
+   align-items: center;
+}
+.topbar p {
+    margin-right: 5px;
+    font-family: 'Fredoka', sans-serif;
+}
+.topbar p1{
+    margin-right: 5px;
+    margin-left: 10px;
+    font-family: 'Fredoka', sans-serif;
+}
+.admission{
+     background-color: #efc04a;
+     padding: 5px 10px;
+     border-radius: 10px;
+     border: none;
+     transition: all ease 0.3s ;
+     margin-left: 600px;
+      margin-right: -50px;
+}
+.admission a{
+    color: #0c0c31;
+     /* font-weight: 700; */
+     font-family: 'Fredoka', sans-serif;
+}
+.admission:hover{
+    transform: scale(1.1);
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav {
+    padding: 5px 40px;
+    display: flex;
+    justify-content: space-between;
+    /* border-bottom: #f0d080; */
+    align-items: center;
+    border-bottom: 2px solid #c9a84c;
+    height: 70px;
+    /* position: fixed; */
+    width: 100%;
+    background-color: white;
+}
+.nav-links{
+    display: flex;
+    gap: 40px;
+}
+.nav-links a{
+    color: #5a6070;
+    transition: all ease 0.3s ;
+    /* position: relative; */
+    width: max-content;
+    font-family: 'Fredoka', sans-serif;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 2px;
+    background: #a3863c;
+    transform: scaleX(0);
+    /* transform-origin: left; */
+    transition: transform 0.3s ;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    transform: scaleX(1);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #0c0c31;
+    transform: scale(1.1);
+}
+.logo{
+    display: flex;
+    /* margin-left: -200px; */
+    transition: all ease 300ms;
+}
+.logo:hover{
+    transform: scale(1.1);
+}
+.logo-img img {
+    width: 40px;
+    height: 40px;
+    transition: all ease 300ms;
+}
+.logo:hover .logo-img img {
+    transform: rotate(-8deg) scale(1.2);
+}
+.logo-text{
+    margin-left: 10px;
+}
+.logo-text h1 {
+    color: #0d1b3e;
+    font-size: 18px;
+    font-family: 'Fredoka', sans-serif;
+}
+.logo-text h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 15px;
+    color: #8b6914;
+}
+.contact-btn{
+    background-color: #0d1b3e;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 20px;
+    transition: all ease 0.3s;
+}
+.contact-btn:hover{
+    transform: scale(1.1);
+    background-color: #f0cf7d;
+    cursor: pointer;
+}
+.contact-btn:hover a{
+        color: #0c0c31;
+        font-weight: 700;
+}
+.contact-btn a{
+    color: white;
+    font-weight: 700;
+}
+#top-section{
+    padding: 50px;
+    background-color: #1b3064;
+    /* margin-top: 100px; */
+}
+.content h3{
+    color: #d0d0d3;
+    font-family: 'playfair display',sans-serif;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.content h1 {
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom:10px ;
+}
+.content p{
+    color: #d8d8dd;
+    text-align: center;
+}
+/* ===================== RESPONSIVE: SHARED ===================== */
