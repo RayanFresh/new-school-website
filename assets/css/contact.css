@@ -429,7 +429,7 @@ img { max-width: 100%; height: auto; }
 .nav-toggle:checked ~ .hamburger span:nth-child(2) { opacity: 0; }
 .nav-toggle:checked ~ .hamburger span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
-@media (max-width: 992px) {][]ioooooooooooooooooooooooooooooooooo=
+@media (max-width: 992px) {
 p    .logo { margin-left: 0 !important; }
     .contact-btn { margin-right: 0 !important; }
     .hamburger { display: flex; order: 3; }
